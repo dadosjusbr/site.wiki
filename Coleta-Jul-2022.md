@@ -10,7 +10,7 @@ Mês de referência: jul 2022
 | MPDFT |  OK    |  --        ||
 | MPMT  |  OK    |  --        |[Erro corrigido](https://github.com/dadosjusbr/coletor-mpmt/pull/2)|
 | MPCE  |  OK    |  --        ||
-| MPPB  |  2     |  --        |Erro em correção|
+| MPPB  |  4     |  sem dados |[Erro corrigido](https://github.com/dadosjusbr/coletor-mppb/pull/7)| 
 | MPAM  |  4     |  sem dados ||
 | MPMS  |  OK    |  --        ||
 | MPAP  |  OK    |  --        ||
