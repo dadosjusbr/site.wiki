@@ -1,6 +1,7 @@
 Mês de referência: jul 2022
 <br>Data da realização das coletas: 16 ago 2022
-
+<br>Data da realização da recoleta: 01 set 2022
+### Coleta
 | Órgão | Status | Resultado  |  Obs |
 |-------|--------|------------|------|
 | MPAL  |  4     |  sem dados ||
@@ -23,7 +24,7 @@ Mês de referência: jul 2022
 | TJRS  |  OK    |  --        ||
 | TJPA  |  OK    |  --        ||
 | TJSC  |  OK    |  --        ||
-| TJDFT  |  4    |  sem dados        ||
+| TJDFT  |  4    |  sem dados ||
 | TJMT  |  OK    |  --        ||
 | TJES  |  OK    |  --        ||
 | TJMS  |  OK    |  --        ||
@@ -31,13 +32,13 @@ Mês de referência: jul 2022
 | TJMA  |  OK    |  --        ||
 | TJTO  |  OK    |  --        ||
 | TJAP  |  OK    |  --        ||
-| TJAC  |  4    |  sem dados        ||
+| TJAC  |  4    |  sem dados  ||
 | TJRR  |  OK    |  --        ||
-| TJCE  |  4    |  sem dados        ||
-| TJRJN  |  4    | sem dados        ||
+| TJCE  |  4    |  sem dados  ||
+| TJRN  |  4    | sem dados   ||
 | TJPB  |  OK    |  --        ||
-| TJAL  |  4    |  sem dados        ||
-| TJPI  |  4    |  sem dados        ||
+| TJAL  |  4    |  sem dados  ||
+| TJPI  |  4    |  sem dados  ||
 | TJBA  |  OK    |  --        ||
 | TJPE  |  OK    |  --        ||
 | TJGO  |  OK    |  --        ||
@@ -45,7 +46,17 @@ Mês de referência: jul 2022
 | TJPR  |  OK    |  --        ||
 | TJMG  |  OK    |  --        ||
 
-
-
-
-
+### Recoleta
+| Órgão | Status | Resultado  |  Obs |
+|-------|--------|------------|------|
+| MPAL  |  4     | sem dados  ||
+| MPPE  |  4     |  sem dados ||
+| MPPB  |  4     |  sem dados ||
+| MPAM  |  4     |  sem dados ||
+| TJSP  |  OK    |  --  ||
+| TJDFT |  OK    |  -- ||
+| TJAC  |  4    |  sem dados  ||
+| TJCE  |  4    |  sem dados  ||
+| TJRN  |  4    | sem dados   ||
+| TJAL  |  4    |  sem dados  ||
+| TJPI  |  4    |  sem dados  ||
