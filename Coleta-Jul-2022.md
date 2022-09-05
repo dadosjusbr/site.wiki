@@ -5,7 +5,7 @@ Mês de referência: jul 2022
 | Órgão | Status | Resultado  |  Obs |
 |-------|--------|------------|------|
 | MPAL  |  4     |  sem dados ||
-| MPPE  |  4     |  sem dados ||
+| MPPE  |  OK     |  -- | 05/09/2022|
 | MPPR  |  OK    |  --        ||
 | MPGO  |  OK    |  --        ||
 | MPDFT |  OK    |  --        ||
