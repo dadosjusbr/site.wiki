@@ -9,9 +9,51 @@ Siga os passos no tutotial oficial para a instalação do EB CLI: https://github
 ## 2 Configurando EB CLI
 
 `eb init` Siga as instruções indicando:
-* região
+* região: us-east-1
 * suas credenciais AWS (access-id e access-key)
 * aplicação: dadosjusbr-prod
 * usando Docker
 * e pares de chaves SSH
 
+Caso exista algo errado, você deve remover o diretório `.elasticbeanstalk` e executar `eb init` novamente.
+
+Para verificar se está tudo certo, rodar `eb list` e ele deve listar os dois ambientes da aplicação dadosjusbr-prod:
+
+- dadosjusbr-api
+- dadosjusbr-site
+
+O comando `eb list` marca com um asterisco o ambiente corrente. Caso precise mudar, basta usar `eb use {AMBIENTE}`.
+
+## 3 Rodando Localmente
+
+O EBS chama variáveis de ambiente de propriedades do ambiente. Para mostrar as variáveis de ambiente no ambiente local, devemos usar o comando:
+
+```sh
+eb local printenv
+```
+
+Caso as variáveis de ambiente locais não estejam setadas, você deve executar o seguinte comando:
+
+```sh
+eb local setenv `cat .env | sed '/^#/ d' | sed '/^$/ d'`
+```
+
+Depois de configurar as variáveis de ambiente, você pode executar o site através do seguinte comando:
+
+```sh
+eb local run
+```
+
+## 4 Realizando o Deploy
+
+O EBS tem algumas características importantes:
+- Ele usa o comando `git archive` para realizar o empacotamento do artefato (_zip bundle_) que vai para produção, ou seja, nada que está no `.gitignore` ou que não está comitado entra no artefato
+- Ele gera um arquivo `.env` com as propriedades de ambiente configuradas e coloca na raiz do projeto (nós fazemos uso disso no docker-compose.yaml)
+
+Dito isso, para realizar o deploy, basta executar:
+
+```sh
+eb deploy
+```
+
+Para o site, a implantação demorará em torno de 4 minutos.
