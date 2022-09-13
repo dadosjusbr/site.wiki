@@ -46,7 +46,9 @@ Depois de configurar as variáveis de ambiente, você pode executar o site atrav
 eb local run
 ```
 
-Caso tenha tenha o seguinte problema:
+## Problemas conhecidos
+
+### Permission denied
 
 >  eb local run
 > Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Post "http://%2Fvar%2Frun%2Fdocker.sock/v1.24/images/create?fromImage=node&tag=lts-alpine": dial unix /var/run/docker.sock: connect: permission denied
@@ -72,6 +74,13 @@ $ docker run hello-world
 > Você pode encontrar mais informações aqui:
 https://stackoverflow.com/questions/48957195/how-to-fix-docker-got-permission-denied-issue
 
+### No space left on device
+
+> docker system prune 
+
+ou, para remover tudo mesmo:
+
+> docker system prune --all --force
 
 
 ## 4 Realizando o Deploy
