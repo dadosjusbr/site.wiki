@@ -2,6 +2,8 @@ Este projeto usa [AWS Elastic Beanstalk](https://docs.aws.amazon.com/elastic-bea
 
 É recomendado usar o [EB CLI](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3-install.html) para realização de deploys.
 
+É necessário que o administrador (danielfireman) adicione crie uma conta na AWS e adicione ao grupo IAM de desenvolvedores.
+
 ## 1 Instalando o EB CLI
 
 Siga os passos no tutotial oficial para a instalação do EB CLI: https://github.com/aws/aws-elastic-beanstalk-cli-setup
@@ -13,7 +15,7 @@ Siga os passos no tutotial oficial para a instalação do EB CLI: https://github
 * suas credenciais AWS (access-id e access-key)
 * aplicação: dadosjusbr-prod
 * usando Docker
-* e pares de chaves SSH
+* Não precisa crir pares de chaves SSH agora
 
 Caso exista algo errado, você deve remover o diretório `.elasticbeanstalk` e executar `eb init` novamente.
 
@@ -43,6 +45,15 @@ Depois de configurar as variáveis de ambiente, você pode executar o site atrav
 ```sh
 eb local run
 ```
+
+Caso tenha tenha o seguinte problema:
+
+>  eb local run
+> Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Post "http://%2Fvar%2Frun%2Fdocker.sock/v1.24/images/create?fromImage=node&tag=lts-alpine": dial unix /var/run/docker.sock: connect: permission denied
+
+
+https://stackoverflow.com/questions/48957195/how-to-fix-docker-got-permission-denied-issue
+
 
 ## 4 Realizando o Deploy
 
