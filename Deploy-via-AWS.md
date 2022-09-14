@@ -92,3 +92,11 @@ eb deploy
 ```
 
 Para o site, a implantação demorará em torno de 4 minutos.
+
+## Comandos Importantes
+
+### Transformando um .env em variáveis de ambiente do EBS
+
+```sh
+eb local setenv `cat .env | sed '/^#/ d' | sed '/^$/ d'`
+```
