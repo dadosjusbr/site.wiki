@@ -28,19 +28,15 @@ O comando `eb list` marca com um asterisco o ambiente corrente. Caso precise mud
 
 ## 3 Rodando Localmente
 
-O EBS chama variáveis de ambiente de propriedades do ambiente. Para mostrar as variáveis de ambiente no ambiente local, devemos usar o comando:
+Primeiramente, você deve subir a API do dadosjusbr localmente. Instruções [aqui](https://github.com/dadosjusbr/api).
+
+Você vai precisar do arquivo `.env` na raiz do repositório. Ele uma versão modificada das variáveis de ambiente de produção, as quais podem ser obtidas com:
 
 ```sh
-eb local printenv
+eb printenv
 ```
 
-Caso as variáveis de ambiente locais não estejam setadas, você deve executar o seguinte comando:
-
-```sh
-eb local setenv `cat .env | sed '/^#/ d' | sed '/^$/ d'`
-```
-
-Depois de configurar as variáveis de ambiente, você pode executar o site através do seguinte comando:
+Substitua o `api.dadosjusbr.org` por {endereço IP}:8081, que é o endereço local da API dadosjusbr. Com isso, você pode executar o site localmente através do seguinte comando:
 
 ```sh
 eb local run
