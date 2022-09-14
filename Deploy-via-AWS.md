@@ -36,7 +36,13 @@ Você vai precisar do arquivo `.env` na raiz do repositório. Ele uma versão mo
 eb printenv
 ```
 
-Substitua o `api.dadosjusbr.org` por {endereço IP}:8081, que é o endereço local da API dadosjusbr. Com isso, você pode executar o site localmente através do seguinte comando:
+Substitua o `api.dadosjusbr.org` por {endereço IP}:8081, que é o endereço local da API dadosjusbr. Além do arquivo `.env`, você vai precisar da variável de ambiente `PORT` configurada. Para tal, você deve executar:
+
+```sh
+eb local setenv PORT=8080
+```
+
+Com isso, você pode executar o site localmente na porta 8080 através do seguinte comando:
 
 ```sh
 eb local run
