@@ -12,7 +12,7 @@ Data da realização das coletas: 16-09-2022 | 01-10-2022
 | MPCE | OK |--||
 | MPPB | 4 |sem dados||
 | MPAM | 4 |sem dados||
-| MPMS | 1 |||
+| MPMS | OK |--||
 | MPAP | OK |--||
 | MPRO | OK |--||
 | MPMA | OK |--||
@@ -67,7 +67,7 @@ Data da realização das coletas: 16-09-2022 | 01-10-2022
 | MPCE | OK |--||
 | MPPB | 4 |sem dados||
 | MPAM | 4 |sem dados||
-| MPMS | 1 |||
+| MPMS | OK |--||
 | MPAP | OK |--||
 | MPRO | OK |--||
 | MPMA | OK |--||
