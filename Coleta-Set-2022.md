@@ -1,4 +1,4 @@
-Data da realização das coletas: 16-10-2022
+Data da realização das coletas: 16-10-2022<br>
 Mês de referência: Setembro/2022
 ### Coleta
 | Órgão | Status | Resultado  |  Obs |
