@@ -61,7 +61,7 @@ Mês de referência: Setembro/2022
 | TJTO | 4 |sem dados||
 | TJSE | OK |--||
 | TJBA | OK |--||
-| MPMG | 5 ||
-| MPMT | 1 ||
-| MPRO | 1 ||
-| MPPE | 1 ||
+| MPMG | 5 |||
+| MPMT | OK |--|coletado 17/10|
+| MPRO | OK |--|coletado 17/10|
+| MPPE | 4 |sem dados|coletado 17/10|
