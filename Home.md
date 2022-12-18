@@ -3,3 +3,4 @@
 - [Agosto 2022](Coleta-Ago-2022)
 - [Setembro 2022](Coleta-Set-2022)
 - [Outubro 2022](Coleta-Out-2022)
+- [Novembro 2022](Coleta-Nov-2022)
