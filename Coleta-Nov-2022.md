@@ -79,6 +79,6 @@ Data da realização das coletas: 16-12-2022
 | TJBA | 11 | 2022 | OK |--||
 | TRT20 | 11 | 2022 | OK |--||
 | TRT5 | 11 | 2022 | 4 |sem dados||
-| MPPR | 11 | 2022 | 5 |erro||
+| MPPR | 11 | 2022 | 5 |erro|4, [Erro no coletor](https://github.com/dadosjusbr/coletor-mppr/pull/2)|
 | MPMT | 11 | 2022 | 1 |erro|OK, 18/12/2022|
 | MPPE | 11 | 2022 | 1 |erro|OK, 18/12/2022|
