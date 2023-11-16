@@ -12,3 +12,4 @@
 - [Maio 2023](Coleta-Mai-2023)
 - [Junho 2023](Coleta-Jun-2023)
 - [Setembro 2023](Coleta-Set-2023)
+- [Outubro 2023](Coleta-Out-2023)
