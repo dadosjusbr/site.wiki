@@ -19,3 +19,4 @@
 - [Dezembro 2023](Coleta-Dez-2023)
 ### 2024
 - [Janeiro 2024](Coleta-Jan-2024)
+- [Fevereiro 2024](Coleta-Fev-2024)
