@@ -23,3 +23,4 @@
 - [Março 2024](Coleta-Mar-2024)
 - [Abril 2024](Coleta-Abr-2024)
 - [Maio 2024](Coleta-Mai-2024)
+- [Junho 2024](Coleta-Jun-2024)
